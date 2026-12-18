@@ -1,0 +1,1 @@
+import{j as s,D as o}from"./index-DJ4aGEYQ.js";function n({who:e,at:r}){return s.jsxs("span",{className:"min-w-0",children:[s.jsx("span",{style:{color:"var(--color-bright-dim)"},children:e}),r&&s.jsxs("span",{style:{color:"var(--color-mute)"},children:[" · ",s.jsx(o,{iso:r})]})]})}export{n as B};

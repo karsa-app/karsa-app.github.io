@@ -216,6 +216,8 @@ a { color: var(--color-accent); text-decoration: none; }
 .hero .lead {
   font-size: clamp(1.0625rem, 2.4vw, 1.375rem);
   max-width: 42ch;
+  /* No word left alone on its last line. */
+  text-wrap: pretty;
   margin: 1.5rem 0 0.5rem;
 }
 .hero .accent { color: var(--color-accent); }
@@ -931,6 +933,37 @@ a { color: var(--color-accent); text-decoration: none; }
   .steps { gap: 1.25rem; }
   .teams { padding: 2rem 1.25rem; }
   .band { padding: 2.5rem 1.25rem; }
+}
+
+/* ── On premise (on-premise.html, spec_01MA2P8GD5J5) ──────────────────── */
+
+.cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.use-kind {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+.uses .card h3 { font-size: 1.375rem; margin-bottom: 0.6rem; }
+.uses .card p:last-child { font-size: 0.9375rem; line-height: 1.6; }
+/* Six, three by two; two across, then one, narrower. */
+.box-grid { margin-bottom: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 800px) {
+  .box-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* The home page's For teams: Talk to us, and on premise beside it. */
+.teams-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem 1.5rem; }
+/* The demo's line under the frames, always shown (the home page's turns into the story's caption). */
+.live-about { max-width: 46rem; margin-top: 0.25rem; }
+/* Room between the hero and the demo, whose caption sits on top of it. */
+.hero-spaced { padding-bottom: 4.5rem; }
+.live-about b { font-weight: 500; color: var(--color-bright); }
+@media (max-width: 640px) {
+  .cards-2 { grid-template-columns: minmax(0, 1fr); }
+  .hero-spaced { padding-bottom: 3rem; }
+  .box-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ── Footer ───────────────────────────────────────────────────────────── */

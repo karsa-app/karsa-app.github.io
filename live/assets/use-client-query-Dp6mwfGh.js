@@ -1,0 +1,1 @@
+import{r as t}from"./index-DJ4aGEYQ.js";import{f7 as u,ck as n,a1 as o}from"./phone-bar-D_0e9W9E.js";function c(r,e){const s=t.useMemo(()=>u(r),[r]);return{rows:t.useMemo(()=>{if(!e.trim())return r;try{return n(r,o(e))}catch{return r}},[r,e]),fields:s}}export{c as u};

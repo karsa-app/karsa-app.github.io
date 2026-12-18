@@ -1,0 +1,1 @@
+import{fg as o,j as i}from"./index-DJ4aGEYQ.js";import{S as p}from"./SubscriberList-B2NQlZjJ.js";import"./phone-bar-D_0e9W9E.js";import"./subscriber-trigger-DRuTslrP.js";function a({projectId:r,frontmatter:t}){const s=o();return i.jsx(p,{projectId:r,projectSeg:s,app:String(t.id??"")})}export{a as default};

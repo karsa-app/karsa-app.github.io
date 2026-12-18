@@ -202,6 +202,7 @@ The agent's first reply comes in a minute or so. If the chat shows "couldn't fin
 ## Reference
 
 - Manual: https://karsa.app/doc/
+- On premise (Karsa inside a company's network, on the models it runs itself; what teams delegate to it, and what's in the box): https://karsa.app/on-premise/
 - Install script (read it first if you like): https://karsa.app/install.sh
 
 ## Notes for agents

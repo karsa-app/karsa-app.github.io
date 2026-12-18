@@ -15,11 +15,11 @@
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="Karsa flame on a dark background" />
-  <link rel="stylesheet" href="/styles.css?v=a9da938f" />
+  <link rel="stylesheet" href="/styles.css?v=227db595" />
 </head>
 <body>
-  <!-- "Request access" and "Talk to us" share one inbox (mailto) until the
-       waitlist form from install/beta.json is wired (spec_01KVE4X4BM2A §3.2). -->
+  <!-- "Request access" and "Talk to us" share one inbox (mailto) until
+       the page has a form of its own for Karsa Cloud's list (spec_01M5RDB77WQ7 decision 49). -->
   <header class="site-header">
     <a class="brand" href="/" aria-label="Karsa home">
       <img src="/karsa-logo.png" alt="" />
@@ -254,7 +254,11 @@
             <p>Mix AI vendors and switch any time.</p>
           </li>
         </ul>
-        <a class="ghost-btn" href="mailto:hello@karsa.app?subject=Karsa%20for%20teams">Talk to us</a>
+        <div class="teams-actions">
+          <a class="ghost-btn" href="mailto:hello@karsa.app?subject=Karsa%20for%20teams">Talk to us</a>
+          <!-- On premise (spec_01MA2P8GD5J5 decision 1): listed, a quiet link where teams read about their walls. -->
+          <a class="band-link" href="/on-premise/">On your own models: Karsa on premise</a>
+        </div>
       </div>
     </section>
 
@@ -302,6 +306,7 @@
       <span class="copy">© 2026 Karsa</span>
       <nav class="nav">
         <a href="/doc/">Manual</a>
+        <a href="/on-premise/">On premise</a>
         <a href="/packages/">Packages</a>
         <a href="mailto:hello@karsa.app">Contact</a>
       </nav>
