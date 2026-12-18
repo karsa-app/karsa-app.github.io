@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Karsa — the runtime for AI-native software</title>
-  <meta name="description" content="The runtime for AI-native software. AI runs the day-to-day work, changes the app while it runs, and maintains it. Your app is plain files: run it on your computer or in the cloud, and take it anywhere. Private beta for macOS and Linux." />
+  <title>Karsa — less chatting, more working</title>
+  <meta name="description" content="You already paid for an AI subscription. Now, put it to work." />
   <link rel="icon" type="image/png" href="/favicon-64.png" />
-  <meta property="og:title" content="Karsa — the runtime for AI-native software" />
-  <meta property="og:description" content="The runtime for AI-native software. AI runs the day-to-day work, changes the app while it runs, and maintains it. Your app is plain files: run it on your computer or in the cloud, and take it anywhere." />
+  <meta property="og:title" content="Karsa — less chatting, more working" />
+  <meta property="og:description" content="You already paid for an AI subscription. Now, put it to work." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://karsa.app/" />
-  <meta property="og:image" content="https://karsa.app/og-image-dark.png" />
+  <meta property="og:image" content="https://karsa.app/og-home.png" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="512" />
-  <meta property="og:image:height" content="512" />
-  <meta property="og:image:alt" content="Karsa flame on a dark background" />
-  <link rel="stylesheet" href="/styles.css?v=227db595" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Karsa: “Dear AI — less chatting, more working, please.” above the app, a café's transactions and its chat" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="/styles.css?v=66170a8f" />
 </head>
 <body>
   <!-- "Request access" and "Talk to us" share one inbox (mailto) until
@@ -35,10 +36,10 @@
     <!-- The category, before the demo (spec_01M61TT0VRA9 decision 19): Karsa is where
          AI-native software lives; the demo shows it, the sections under it say why it
          isn't another app builder. Install follows the demo. -->
-    <section class="wrap hero">
+    <section class="wrap hero hero-spaced">
       <p class="eyebrow">Private beta</p>
-      <h1 class="display">The runtime for <span class="accent nowrap">AI-native</span> software.</h1>
-      <p class="lead">AI runs the day-to-day work, changes the app while it runs, and maintains it. Your app is plain files: run it on your computer or in the cloud, and take it anywhere, even if Karsa goes away.</p>
+      <h1 class="display">Dear AI&nbsp;— less chatting, <span class="accent">more working</span>, please.</h1>
+      <p class="lead">You already paid for an AI subscription.<br /> Now, put it to work.</p>
     </section>
 
     <!-- Karsa, live (spec_01M61TT0VRA9): the web app itself on sample data, in a
@@ -55,9 +56,7 @@
         <button type="button" data-case="cafe" data-steps="Ask in plain words.|Karsa sets up your books.|Drop in your statements.|Snap a receipt.|Ask how you're doing.|Ask where the money goes.|Open the numbers behind it.|Ask the data." aria-pressed="true">Café Books</button>
         <button type="button" data-case="deals" data-steps="Ask in plain words.|Karsa makes the table.|Drop in the decks.|Put two agents on it.|Ask the data.|Make it weekly." aria-pressed="false">Deal Flow</button>
         <button type="button" data-case="store" data-steps="Ask in plain words.|Karsa makes the tables.|Drop in your exports.|Ask the data.|Approve it in a word.|Make it daily." aria-pressed="false">Online Store</button>
-        <button type="button" data-case="releases" data-steps="Say what's wrong.|Claude Code finds the cause.|Codex writes the fix.|Claude Code reviews it.|Close it, write it up.|Ask the data." aria-pressed="false">Releases</button>
         <button type="button" data-case="rentals" data-steps="Ask in plain words.|Karsa makes the tables.|Drop in the leases.|Send a tenant's photo.|Find the plumber.|Ask the data.|Make it monthly." aria-pressed="false">Rentals</button>
-        <button type="button" data-case="clinic" data-steps="Ask in plain words.|On the clinic's own servers: nothing leaves its network.|Ask the data.|Reminders drafted, for you to send.|Make it every weekday." data-note="Here the agents run on an open model on the clinic's own servers: nothing leaves its network." data-note-link="Talk to us to set it up" data-note-href="mailto:hello@karsa.app?subject=Karsa%20Sovereign%20AI" aria-pressed="false">Clinic (Sovereign AI)</button>
       </div>
       <!-- The tab's story: each step's caption, its dots (one plays from its step, drawn from its tab), pause and replay. -->
       <div class="live-story" hidden>
@@ -104,58 +103,83 @@
       <p class="live-case-note" hidden></p>
     </section>
 
-
-    <!-- Stands in for customer logos until there are some. Names as text,
-         never vendor logos, so it can't read as an endorsement. -->
-    <section class="wrap strip" aria-label="Compatibility">
-      <p>Works with <b>Claude Code</b> and <b>Codex</b>. Runs on <b>macOS</b>, <b>Linux</b>, or your own server.</p>
-    </section>
-
-    <!-- The body-and-brain idea: Karsa is the body, the agent is the brain. -->
-    <!-- What AI-native means on Karsa (decision 19): the four things an app gets by
-         living here, then how that differs from building with AI, then the app as a
-         folder, for the engineers. -->
-    <section class="wrap section" id="ai-native">
-      <h2 class="section-rule">AI-native, on Karsa</h2>
-      <ul class="cards cards-4">
+    <!-- What you delegate (the user, 2026-12-17: the home page is for prosumers; three plain
+         examples, each what Karsa does and what you can ask it). Each true of its demo tab:
+         Café Books, Deal Flow, Rentals. -->
+    <section class="wrap section" id="use-cases">
+      <h2 class="section-rule">What you delegate</h2>
+      <ul class="cards cards-3">
         <li class="card">
-          <h3>AI runs the day-to-day.</h3>
-          <p>Agents do the work on schedule and when things happen: the books every morning, the reorder when stock runs low.</p>
+          <h3>Bookkeeping</h3>
+          <p>Karsa files your statements and receipts as they come in. Ask it anything about your books.</p>
         </li>
         <li class="card">
-          <h3>It changes while it runs.</h3>
-          <p>Ask for a new field, a view or a rule, and the live app has it. No rebuild, no redeploy.</p>
+          <h3>Private investing</h3>
+          <p>Karsa gathers deals and signals from decks, sheets and the web. Ask it for due diligence findings.</p>
         </li>
         <li class="card">
-          <h3>AI helps maintain it.</h3>
-          <p>Ask agents to update and troubleshoot the app. Review their changes and decide what to keep.</p>
-        </li>
-        <li class="card">
-          <h3>Your files stay yours.</h3>
-          <p>Keep your records and app files in git, and run them with a compatible Karsa runtime on infrastructure you control.</p>
+          <h3>Managing rentals</h3>
+          <p>Karsa keeps your leases, rent and repair requests in order. Ask it to find a good vendor for a repair.</p>
         </li>
       </ul>
     </section>
 
+    <!-- Not an app builder, not an assistant (the user, 2026-12-17: it has to be distinctively
+         Karsa): the two things people know, and what Karsa does that neither does. A table: a ✓
+         or ✗ for them, Karsa's ✓ says how; each row one thing, no overlap. The first row is a
+         warm-up all three pass, so neither column reads as a strawman (builders do scheduled
+         work now: Lovable's automations and workflows, Replit's routines). Examples named in the
+         key line, checked December 2026; re-check the marks when they ship. What makes each ✗
+         fair: "out of the box" (builders add a sign-in when asked, not roles on every action);
+         "records" (Lovable reverts code, not data; Replit restores a whole database, not each
+         change with who made it); "on your computer" (all of them run on their own cloud);
+         "your own plan" (builders bill their own credits, even when you pick Claude, GPT or Kimi in
+         Replit; each assistant runs only its maker's AI). -->
     <section class="wrap section" id="why">
-      <h2 class="section-rule">Not another app builder</h2>
-      <ul class="cards cards-3 compare">
-        <li class="card">
-          <p class="compare-kind">AI app builders</p>
-          <h3>Build and ship apps.</h3>
-          <p>AI helps create and deploy the app, with hosting and maintenance options that vary by platform.</p>
-        </li>
-        <li class="card">
-          <p class="compare-kind">AI assistants and agents</p>
-          <h3>Work across your tools.</h3>
-          <p>Agents handle ongoing tasks using their memory, connected apps and schedules.</p>
-        </li>
-        <li class="card card-karsa">
-          <p class="compare-kind">Karsa</p>
-          <h3>Is where the app lives.</h3>
-          <p>Your app's records, rules, schedules and agents run together. Agents work inside that system, and you review their changes.</p>
-        </li>
-      </ul>
+      <h2 class="section-rule">Not an app builder. Not an assistant.</h2>
+      <p class="compare-key">App builders: Lovable, Replit and the like. Assistants: ChatGPT's dots, Grok Bot, Muse and the like.</p>
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <td></td>
+            <th scope="col">AI app builders</th>
+            <th scope="col">AI assistants and agents</th>
+            <th scope="col" class="karsa">Karsa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Builds an app and does the day-to-day work while you're away</th>
+            <td data-label="App builders" class="yes"><span aria-hidden="true">✓</span><span class="visually-hidden">Yes</span></td>
+            <td data-label="Assistants" class="yes"><span aria-hidden="true">✓</span><span class="visually-hidden">Yes</span></td>
+            <td data-label="Karsa" class="karsa"><span aria-hidden="true">✓</span> Its agents build the app, then work in it, on a schedule or when something happens.</td>
+          </tr>
+          <tr>
+            <th scope="row">Your whole team in it, out of the box</th>
+            <td data-label="App builders" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Assistants" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Karsa" class="karsa"><span aria-hidden="true">✓</span> Everyone signs in as themselves, with a role in each project.</td>
+          </tr>
+          <tr>
+            <th scope="row">Every change to your records tracked, and undoable</th>
+            <td data-label="App builders" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Assistants" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Karsa" class="karsa"><span aria-hidden="true">✓</span> Saved with who made it, person or agent; any one undone.</td>
+          </tr>
+          <tr>
+            <th scope="row">Plain files in open formats, on your computer</th>
+            <td data-label="App builders" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Assistants" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Karsa" class="karsa"><span aria-hidden="true">✓</span> Nothing to export: any system can read them.</td>
+          </tr>
+          <tr>
+            <th scope="row">Runs on your own Claude or ChatGPT plan, or an open model</th>
+            <td data-label="App builders" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Assistants" class="no"><span aria-hidden="true">✗</span><span class="visually-hidden">No</span></td>
+            <td data-label="Karsa" class="karsa"><span aria-hidden="true">✓</span> The plan you already pay for, with open models side by side.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section class="wrap section" id="folder">
@@ -166,16 +190,19 @@
 │   ├── transaction/          <span>records: a markdown file each</span>
 │   │   ├── index.md          <span>its views</span>
 │   │   └── transaction_01M….md
-│   ├── type/transaction/     <span>its fields, as JSON Schema</span>
+│   ├── type/transaction/     <span>its fields</span>
 │   ├── task/                 <span>work, with when and repeat</span>
-│   ├── user/…_claude-code/   <span>an agent: its persona and notes</span>
+│   ├── user/…_claude-code/   <span>an agent and its notes</span>
 │   └── app/                  <span>apps: their code and pages</span>
 ├── scripts/import_books.py   <span>code the agents wrote</span>
 └── .git                      <span>every change, and who made it</span></code></pre>
+        <!-- What matters to the person (the user, 2026-12-18), not how it's built. Each true:
+             agents and apps run as their own OS users (people don't: their calls are checked
+             against their role); the one API also speaks MCP (tools/list, tools/call). -->
         <ul class="folder-notes">
-          <li><b>Read it, diff it, back it up.</b> Records are markdown with their fields on top; every change is a commit.</li>
-          <li><b>Any agent.</b> Claude Code, Codex, or OpenCode on the model you choose, each walled off as its own user. Swap them; the app stays.</li>
-          <li><b>One API.</b> Every record, schedule and agent through one set of operations, from the CLI, the web or an agent.</li>
+          <li><b>Plain files and folders.</b> Each record is a text file. Easy to read, find and share.</li>
+          <li><b>Locked down.</b> Each agent is its own user on your computer, so it opens only the files it's allowed. Each person gets a role, and every action is checked.</li>
+          <li><b>One API for everything.</b> The web app, the command line and other AI agents all go through it. It speaks MCP.</li>
         </ul>
       </div>
     </section>
@@ -201,57 +228,34 @@
       </div>
     </section>
 
-    <section class="wrap section" id="use-cases">
-      <h2 class="section-rule">Built for</h2>
-      <ul class="cards cards-6">
-        <li class="card">
-          <h3>Café Books</h3>
-          <p>Books set up in a chat, receipts snapped, profit answered with the numbers behind it.</p>
-        </li>
-        <li class="card">
-          <h3>Deal Flow</h3>
-          <p>Decks read into your pipeline, diligence split between agents, a brief every Monday.</p>
-        </li>
-        <li class="card">
-          <h3>Online Store</h3>
-          <p>Orders and stock brought in, what runs out answered, a reorder waiting on your yes.</p>
-        </li>
-        <li class="card">
-          <h3>Releases</h3>
-          <p>The cause found in the logs, the fix written and reviewed by two agents, the release notes drafted.</p>
-        </li>
-        <li class="card">
-          <h3>Rentals</h3>
-          <p>Leases read into one table, a tenant's photo made a repair, late rent found, reminders every 5th.</p>
-        </li>
-        <li class="card">
-          <h3>Clinic (Sovereign AI)</h3>
-          <p>A front desk's busy work, on your own servers: tomorrow's schedule ready, insurance cards read, reminders drafted. Nothing leaves your network. <a href="mailto:hello@karsa.app?subject=Karsa%20Sovereign%20AI">Talk to us</a> to set it up.</p>
-        </li>
-      </ul>
+    <!-- Stands in for customer logos until there are some. Names as text,
+         never vendor logos, so it can't read as an endorsement. -->
+    <section class="wrap strip" aria-label="Compatibility">
+      <p>Works with <b>Claude Code</b>, <b>Codex</b> and <b>OpenCode</b>, on Claude, ChatGPT or open models like <b>GLM</b> and <b>DeepSeek</b>. Runs on <b>macOS</b>, <b>Linux</b>, or your own server. Reach it from your phone through <b>Karsa Cloud</b>.</p>
     </section>
 
-    <!-- Claim only what ships today: no SOC 2 or SSO badges until they exist. -->
+    <!-- For teams (the user, 2026-12-17): how it gets a team's work done, on premise's ideas
+         for a team. Claim only what ships today: no SOC 2 or SSO badges until they exist. -->
     <section class="wrap section" id="teams">
       <div class="teams">
         <p class="eyebrow">For teams</p>
-        <h2 class="display teams-title">Runs inside your walls.</h2>
+        <h2 class="display teams-title">More done with less work.</h2>
         <ul class="teams-grid">
           <li>
-            <h3>Your infrastructure</h3>
-            <p>Your laptop or your own server. Data stays on machines you control.</p>
+            <h3>Busy work, delegated</h3>
+            <p>Agents do the exports, reports and reconciliations your team now does by hand.</p>
           </li>
           <li>
-            <h3>Full history in git</h3>
-            <p>Every change is versioned: diff it, revert it.</p>
+            <h3>Around the tools you have</h3>
+            <p>Keep the systems you have. Agents do the work between them.</p>
           </li>
           <li>
-            <h3>Scoped permissions</h3>
-            <p>Agents and apps get only the access you grant.</p>
+            <h3>Everyone, with a role</h3>
+            <p>Each person signs in as themselves and gets a role. Karsa checks every action.</p>
           </li>
           <li>
-            <h3>No vendor lock-in</h3>
-            <p>Mix AI vendors and switch any time.</p>
+            <h3>Every step on record</h3>
+            <p>Every change is saved with who made it. Any change can be undone.</p>
           </li>
         </ul>
         <div class="teams-actions">
@@ -267,11 +271,11 @@
       <div class="faq">
         <details>
           <summary>What does it cost?</summary>
-          <p>Free for personal use. No account, and no new AI bill.</p>
+          <p>Free for personal use, and no new AI bill.</p>
         </details>
         <details>
           <summary>Which AI subscription do I need?</summary>
-          <p>The Claude Code or Codex you already have. More agents are coming.</p>
+          <p>The Claude or ChatGPT plan you already have, through Claude Code or Codex. Or OpenCode, with an open model like GLM or DeepSeek.</p>
         </details>
         <details>
           <summary>Where does my data live?</summary>
@@ -292,7 +296,7 @@
          button scrolls back up to it; html{scroll-behavior:smooth} animates it. -->
     <section class="wrap section" id="get-started">
       <div class="band">
-        <h2 class="display band-title">Your AI system should outlive your AI provider.</h2>
+        <h2 class="display band-title">Put your AI plan to work.</h2>
         <div class="band-actions">
           <a class="cta-btn" href="#get-karsa">Get started <span aria-hidden="true">↑</span></a>
           <a class="band-link" href="mailto:hello@karsa.app?subject=Karsa%20beta%20access">Request access</a>

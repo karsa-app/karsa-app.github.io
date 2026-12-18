@@ -713,6 +713,10 @@ a { color: var(--color-accent); text-decoration: none; }
 @media (min-width: 900px) {
   .live-tabs { justify-content: center; }
 }
+/* A phone: two rows of two, so no tab hides past the edge. */
+@media (max-width: 520px) {
+  .live-tabs { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; overflow: visible; }
+}
 
 /* ── Works-with strip ─────────────────────────────────────────────────
    Stands in for customer logos: vendor names as text, never logos. */
@@ -804,6 +808,51 @@ a { color: var(--color-accent); text-decoration: none; }
 }
 .compare .card-karsa { border-color: var(--color-accent-dim); background: var(--color-accent-bg); }
 .compare .card-karsa .compare-kind { color: var(--color-accent); }
+
+/* Not an app builder, not an assistant: a ✓ or ✗ for each, Karsa's ✓ with how. A phone reads
+   each row as a card: the feature, the two marks on one line, then Karsa's. */
+.compare-key { margin: -0.5rem 0 1.5rem; font-size: 0.875rem; color: var(--color-mute); text-wrap: pretty; }
+.compare-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9375rem; }
+.compare-table th, .compare-table td { padding: 0.9rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-line); }
+.compare-table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-mute);
+  vertical-align: bottom;
+}
+.compare-table thead th.karsa { color: var(--color-accent); }
+.compare-table tbody th { font-weight: 500; color: var(--color-bright); width: 34%; }
+.compare-table .yes, .compare-table .no { width: 14%; text-align: center; font-size: 1.05rem; }
+.compare-table thead th { text-align: center; }
+.compare-table .yes { color: var(--color-bright-dim); }
+.compare-table .no { color: var(--color-mute); opacity: 0.7; }
+.compare-table .karsa { background: var(--color-accent-bg); border-left: 1px solid var(--color-accent-dim); border-right: 1px solid var(--color-accent-dim); color: var(--color-bright); }
+.compare-table .karsa > span { color: var(--color-accent); margin-right: 0.35rem; }
+.compare-table thead .karsa { border-top: 1px solid var(--color-accent-dim); border-radius: 10px 10px 0 0; }
+.compare-table tbody tr:last-child .karsa { border-bottom-color: var(--color-accent-dim); border-radius: 0 0 10px 10px; }
+@media (max-width: 640px) {
+  .compare-table thead { display: none; }
+  .compare-table, .compare-table tbody, .compare-table tr { display: block; width: 100%; }
+  .compare-table tr { border: 1px solid var(--color-line); border-radius: 10px; margin-bottom: 0.75rem; overflow: hidden; }
+  .compare-table tbody th { display: block; width: auto; border: 0; padding-bottom: 0.4rem; }
+  .compare-table .yes, .compare-table .no { display: inline-block; width: auto; border: 0; padding: 0 1rem 0.6rem; font-size: 0.875rem; }
+  .compare-table .yes::before, .compare-table .no::before { content: attr(data-label) " "; font-size: 0.8125rem; color: var(--color-mute); }
+  .compare-table .no { opacity: 1; }
+  .compare-table .karsa { display: block; border: 0; border-top: 1px solid var(--color-accent-dim); border-radius: 0; }
+  .compare-table td.karsa::before {
+    content: attr(data-label);
+    margin-right: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .compare-table tbody tr:last-child .karsa { border-radius: 0; }
+}
 
 .folder {
   display: grid;
