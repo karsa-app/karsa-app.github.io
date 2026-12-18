@@ -1,0 +1,1 @@
+import{l as o,j as r}from"./index-BIA4Tk1O.js";import{N as a}from"./NotificationsView-C2jqyqnU.js";import"./phone-bar-D_0e9W9E.js";import"./PageHead-DFjgqoON.js";import"./PageShell-DS5u0yO4.js";function u(){const t=o.useSearch(),e=o.useNavigate();return r.jsx(a,{search:t,onSearch:i=>{e({search:i,replace:!0})}})}export{u as component};

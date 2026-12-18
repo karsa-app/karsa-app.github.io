@@ -1,1 +1,0 @@
-import{j as e}from"./index-DJ4aGEYQ.js";import{A as m}from"./AppFrame-C0f2oNQJ.js";import"./phone-bar-D_0e9W9E.js";function u({projectId:o,id:r,frontmatter:p,fill:t}){return e.jsx(m,{projectId:o,id:r,frontmatter:p,fill:t,route:{page:"home"}})}export{u as default};

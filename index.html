@@ -601,10 +601,11 @@
           });
           render();
           if (!started) return;
-          // A frame not drawn yet starts over on the new case.
+          // A frame not drawn yet starts over on the new case, in its page's place: a new src
+          // would add a step to the visitor's Back.
           screens.forEach(function (screen) {
             if (!shown(screen) || screen.classList.contains("is-live")) return;
-            screen.querySelector("iframe").src = src(frameOf(screen), key);
+            screen.querySelector("iframe").contentWindow.location.replace(src(frameOf(screen), key));
           });
         });
       });
